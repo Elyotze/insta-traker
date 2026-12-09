@@ -30,4 +30,4 @@ deletes all data stored in the browser.
 
 ## Contact
 
-Questions or requests: open an issue at https://github.com/Elyotze/traker/issues
+Questions or requests: open an issue at https://github.com/Elyotze/insta-traker/issues

@@ -73,5 +73,5 @@
   "content_security_policy": {
     "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; default-src 'self'; img-src 'self' data: https://*.cdninstagram.com https://*.fbcdn.net; connect-src 'self' https://*.cdninstagram.com https://*.fbcdn.net; style-src 'self' 'unsafe-inline'"
   },
-  "homepage_url": "https://github.com/Elyotze/traker"
+  "homepage_url": "https://github.com/Elyotze/insta-traker"
 }

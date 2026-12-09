@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Elyotze/traker/actions/workflows/ci.yml"><img src="https://github.com/Elyotze/traker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/Elyotze/insta-traker/actions/workflows/ci.yml"><img src="https://github.com/Elyotze/insta-traker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Manifest-V3-111" alt="Manifest V3">
   <img src="https://img.shields.io/badge/license-MIT-111" alt="MIT">
 </p>
@@ -33,7 +33,7 @@ The interface is in French.
 
 **Chrome Web Store** — _coming soon_.
 
-**Manual** — download the latest [release](https://github.com/Elyotze/traker/releases/latest), unzip it, open
+**Manual** — download the latest [release](https://github.com/Elyotze/insta-traker/releases/latest), unzip it, open
 `chrome://extensions`, enable **Developer mode** and click **Load unpacked**.
 
 Then sign in to instagram.com and click the Traker icon → **Suivre mon compte**.

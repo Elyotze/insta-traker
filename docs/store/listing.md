@@ -25,11 +25,11 @@ Features
 Privacy
 Traker works with the Instagram session already open in your browser. Everything is stored locally: no server, no account, no analytics. The extension never reads your password or cookies.
 
-Open source: https://github.com/Elyotze/traker
+Open source: https://github.com/Elyotze/insta-traker
 
 Traker is an independent project and is not affiliated with Instagram or Meta. The interface is in French.
 
-**Homepage URL / Support URL:** https://github.com/Elyotze/traker
+**Homepage URL / Support URL:** https://github.com/Elyotze/insta-traker
 
 **Graphics:** `icons/icon128.png` · screenshots `docs/store/1-5*.png` (1280×800) · small tile `promo-small-440x280.png` · marquee `promo-marquee-1400x560.png`
 
@@ -52,4 +52,4 @@ Traker is an independent project and is not affiliated with Instagram or Meta. T
 
 **Data usage:** Collects "Personally identifiable information" (usernames of followers) and "Website content"; data stays on the device, is not sold or transferred, not used for unrelated purposes, credit or lending.
 
-**Privacy policy URL:** https://github.com/Elyotze/traker/blob/main/PRIVACY.md
+**Privacy policy URL:** https://github.com/Elyotze/insta-traker/blob/main/PRIVACY.md
