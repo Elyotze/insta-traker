@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Traker — Instagram follower tracker",
+  "short_name": "Traker",
+  "version": "3.2.0",
+  "description": "Track your Instagram followers locally: new followers, unfollows, mutuals and history. No data ever leaves your browser.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "alarms",
+    "notifications",
+    "downloads",
+    "downloads.ui",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://www.instagram.com/*",
+    "https://*.cdninstagram.com/*",
+    "https://*.fbcdn.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Traker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "capture-main.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "capture-bridge.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "ig-overlay.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "minimum_chrome_version": "116",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; default-src 'self'; img-src 'self' data: https://*.cdninstagram.com https://*.fbcdn.net; connect-src 'self' https://*.cdninstagram.com https://*.fbcdn.net; style-src 'self' 'unsafe-inline'"
+  },
+  "homepage_url": "https://github.com/Elyotze/traker"
+}

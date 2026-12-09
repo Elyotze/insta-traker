@@ -1,0 +1,25 @@
+body { width: 360px; min-height: 180px; background: var(--bg); }
+#app { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+
+.head { display: flex; align-items: center; gap: 10px; }
+.head .who { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+.head .who b { font-weight: 650; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.head .who span { font-size: 11.5px; color: var(--faint); }
+.head select { height: 28px; font-size: 12px; max-width: 120px; }
+
+.nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.nums div { background: var(--surface); padding: 9px 4px; text-align: center; }
+.nums b { display: block; font-size: 15px; font-weight: 650; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.nums div > span { font-size: 10.5px; color: var(--faint); }
+
+.btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.scan { display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: var(--muted); }
+.scan .line { display: flex; gap: 8px; align-items: center; }
+.scan .line span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.feed h4 { margin: 0 2px 4px; font-size: 11.5px; font-weight: 600; color: var(--faint); }
+.feed .list { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; }
+.feed .row { height: 42px; padding: 0 8px; gap: 10px; }
+.feed .row .verb { font-size: 12.5px; }
+.feed .row:hover .aside { opacity: 1; }
+.empty { padding: 22px 10px; }

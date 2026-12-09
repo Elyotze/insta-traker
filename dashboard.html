@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Traker</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <aside id="side">
+    <div class="brand"><img src="icons/icon48.png" alt=""><span>Traker</span></div>
+    <div id="switcher"></div>
+    <button class="cmdk" id="openPalette" type="button"></button>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div id="queueBox"></div>
+      <div id="sync"></div>
+      <button class="nav-item" id="openSettings" type="button"></button>
+    </div>
+  </aside>
+
+  <main id="main">
+    <header id="top"></header>
+    <div id="controls"></div>
+    <div id="content"></div>
+  </main>
+
+  <div id="scrim" hidden></div>
+  <aside id="drawer" aria-hidden="true"></aside>
+
+  <dialog id="settings"></dialog>
+  <dialog id="palette"></dialog>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+  <input type="file" id="exportFile" accept=".zip,.json,application/zip,application/json" multiple hidden>
+  <div id="toast" role="status" hidden></div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
