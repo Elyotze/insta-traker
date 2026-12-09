@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Elyotze/insta-traker/actions/workflows/ci.yml"><img src="https://github.com/Elyotze/insta-traker/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://chromewebstore.google.com/detail/gkegaapciglpccoohkfcpbboajelpejg"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-Traker-111?logo=googlechrome&logoColor=white" alt="Chrome Web Store"></a>
   <img src="https://img.shields.io/badge/Manifest-V3-111" alt="Manifest V3">
   <img src="https://img.shields.io/badge/license-MIT-111" alt="MIT">
 </p>
@@ -31,7 +32,7 @@ The interface is in French.
 
 ## Installation
 
-**Chrome Web Store** — _coming soon_.
+**[Chrome Web Store](https://chromewebstore.google.com/detail/gkegaapciglpccoohkfcpbboajelpejg)** — one-click install _(in review)_.
 
 **Manual** — download the latest [release](https://github.com/Elyotze/insta-traker/releases/latest), unzip it, open
 `chrome://extensions`, enable **Developer mode** and click **Load unpacked**.
