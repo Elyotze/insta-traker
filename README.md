@@ -31,10 +31,12 @@ The interface is in French.
 
 ## Installation
 
-1. Download the latest [release](https://github.com/Elyotze/traker/releases/latest) and unzip it, or clone this repository.
-2. Open `chrome://extensions` and enable **Developer mode**.
-3. Click **Load unpacked** and select the folder.
-4. Sign in to instagram.com, then click the Traker icon → **Suivre mon compte**.
+**Chrome Web Store** — _coming soon_.
+
+**Manual** — download the latest [release](https://github.com/Elyotze/traker/releases/latest), unzip it, open
+`chrome://extensions`, enable **Developer mode** and click **Load unpacked**.
+
+Then sign in to instagram.com and click the Traker icon → **Suivre mon compte**.
 
 To update, replace the files and click ↻ in `chrome://extensions` — your data is kept.
 A backup is also written to `Downloads/Traker` and can be restored from the welcome screen.
@@ -42,7 +44,7 @@ A backup is also written to `Downloads/Traker` and can be restored from the welc
 ## Privacy
 
 Traker works with the Instagram session already open in your browser. All data stays in
-`chrome.storage.local`: no server, no account, no password, no telemetry. See [SECURITY.md](SECURITY.md).
+`chrome.storage.local`: no server, no account, no password, no telemetry. See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
 
 ## Development
 

@@ -176,6 +176,10 @@ export function icon(name, size = 16) {
 
 // Shown in Réglages → À propos (newest first).
 export const CHANGELOG = [
+  { v: '3.2.1', items: [
+    'Disponible sur le Chrome Web Store',
+    'Fiche profil : boutons mieux disposés',
+  ] },
   { v: '3.2.0', items: [
     'Interrupteur général des scans automatiques (réglages et menu de synchronisation)',
     'Sécurité renforcée : commandes réservées au tableau de bord, CSP stricte, images filtrées, export CSV protégé',

@@ -1,6 +1,6 @@
 {
   "name": "traker",
-  "version": "3.2.0",
+  "version": "3.2.1",
   "private": true,
   "description": "Chrome extension to track Instagram followers locally.",
   "license": "MIT",
@@ -10,5 +10,7 @@
     "check": "for f in *.js; do node --check \"$f\" || exit 1; done",
     "package": "mkdir -p dist && zip -qr dist/traker-$npm_package_version.zip manifest.json *.js *.html *.css icons"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

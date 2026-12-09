@@ -943,8 +943,10 @@ function renderDrawer() {
     </div>
     <div class="dr-actions">
       ${followBtn(pk, true)}
-      ${isSelf() && F && /^\d+$/.test(pk) ? `<button class="pill-btn lg ghost-danger" data-follow="${esc(pk)}" data-op="remove" title="Il ne te suivra plus (sans être bloqué ni prévenu)">Retirer l’abonné</button>` : ''}
-      ${u.username ? `<a class="btn${isSelf() ? '' : ' primary'}" href="${profileUrl(u.username)}" target="_blank" rel="noopener" title="Ouvrir sur Instagram">${icon('external', 14)}${isSelf() ? 'Profil' : 'Ouvrir sur Instagram'}</a>` : ''}
+      ${isSelf() && F && /^\d+$/.test(pk) ? `<button class="pill-btn lg ghost-danger" data-follow="${esc(pk)}" data-op="remove" title="Retirer cet abonné : il ne te suivra plus, sans être bloqué ni prévenu">Retirer</button>` : ''}
+      ${u.username ? (isSelf()
+        ? `<a class="icon-btn" href="${profileUrl(u.username)}" target="_blank" rel="noopener" title="Ouvrir sur Instagram" style="width:34px;height:34px;box-shadow:inset 0 0 0 1px var(--line-strong)">${icon('external', 15)}</a>`
+        : `<a class="btn primary" href="${profileUrl(u.username)}" target="_blank" rel="noopener">${icon('external', 14)}Ouvrir sur Instagram</a>`) : ''}
       <button class="icon-btn${w ? ' on' : ''}" data-star="${esc(pk)}" title="${w ? 'Ne plus surveiller' : 'Surveiller ce compte'}" style="width:34px;height:34px;box-shadow:inset 0 0 0 1px var(--line-strong)">${icon('star', 15)}</button>
     </div>
     <div class="chips">${chips}</div>
